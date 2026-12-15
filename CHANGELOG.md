@@ -7,6 +7,7 @@
 - Correct the credit total in `sample_files/CO14821.txt` from 72220 to 160146 so it matches the credit transactions.
 - Point the documentation, contributing and license links to valid URLs, and remove the Slack badge and Docker Compose testing line.
 - Move the CLI from `./cmd` to `./cmd/cadeft` so `go install github.com/moov-io/cadeft/cmd/cadeft@latest` installs a `cadeft` binary.
+- Decode `E` and `F` (reversal) transactions from JSON. They were dropped, so `-mode build` wrote a file whose Z record counted reversals that were not in it.
 
 See [GitHub Releases](https://github.com/moov-io/cadeft/releases) for v0.1.0 through v1.1.1.
 
